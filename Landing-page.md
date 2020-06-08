@@ -10,7 +10,8 @@ In some situations you will not need some blocks of the template, in these cases
 
 ## Link edits
 You can edit, duplicate or delete link sections of the template after clicking on the link the information for editing will appear in the menu on the right.
-![https://s7.gifyu.com/images/video-encode-_4_.gif](https://s7.gifyu.com/images/video-encode-_4_.gif)
+![](https://github.com/AGGREGA/help-desk/blob/master/images/04.gif?raw=true)
 
 ## Save landing page
 After finishing the edits, click on the save button and choose a name for your page! You will be redirected to the list of created landings pages and you can immediately click on view to view it.
+![](https://github.com/AGGREGA/help-desk/blob/master/images/05.gif)
