@@ -1,6 +1,4 @@
-# SMS Notification APIs
-
-### **Receiving MO ​Notifications**
+## **Receiving MO ​Notifications**
 
 ​​Every valid keyword answer from ​a recipient, it will forward it ​to this ​URL​ set on the campaign​.
 
@@ -8,7 +6,7 @@
   - Request will be done using the​ **GET** method​. 
   - ​All the fields will be sent as a parameter on the configured URL. ​
 
-## Parameters
+### Parameters
 
 - **keyword**:  valid keyword. Means that the keyword sent by the recipient matches with a keyword configured on the current campaign.
 - **date:**  ​date of the answer.   YYYY-MM-DD hh:mm
