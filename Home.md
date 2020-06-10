@@ -1,2 +1,2 @@
- ### Welcome to wiki from Aggregando group 
-![](https://i.imgur.com/ztRIqNd.png)
+ ### Welcome to wiki from Aggrega
+![](https://i.imgur.com/8YR578n.png)
