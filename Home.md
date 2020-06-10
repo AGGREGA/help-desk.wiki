@@ -1,1 +1,2 @@
-Welcome to the help-desk wiki!
+ ### Welcome to wiki from Aggregando group 
+![](https://i.imgur.com/ztRIqNd.png)
