@@ -9,7 +9,7 @@
 ### Parameters
 
 - **keyword**:  valid keyword. Means that the keyword sent by the recipient matches with a keyword configured on the current campaign.
-- **date:**  ​date of the answer.   YYYY-MM-DD hh:mm
+- **date:**  ​date of the answer.   YYYY-MM-DD hh:mm:ss
 
 - **campaign_id:** the current campaign Identifier that is set for the correspondent campaign of the event of Mo notification.
 - **msisdn:**  ​the original recipient number.  
@@ -21,7 +21,7 @@
 ### Example
 
 
-[https://customerdomain.com?keyword=XXX&date=YYYY-MM-DDhh:mm&campaign_id=xxxx&msisdn=3333333333&first_name=XXX&last_name=XXX&notification_type=mo_notify](https://customerdomain.com?keyword=XXX&date=YYYY-MM-DDhh:mm&campaign_id=xxxx&msisdn=3333333333&first_name=XXX&last_name=XXX&notification_type=mo_notify)
+[https://customerdomain.com?keyword=XXX&date=YYYY-MM-DDhh:mm:ss&campaign_id=xxxx&msisdn=3333333333&first_name=XXX&last_name=XXX&notification_type=mo_notify](https://customerdomain.com?keyword=XXX&date=YYYY-MM-DDhh:mm:ss&campaign_id=xxxx&msisdn=3333333333&first_name=XXX&last_name=XXX&notification_type=mo_notify)
 
 ## Receiving EVENTS ​Notifications​
 ​​Every answer from ​a recipient, it will forward it ​to this ​URL​ set on the campaign​.
@@ -40,7 +40,7 @@ Events can be:
 
 ### Parameters
 
-- **date:**  ​date of the answer.   YYYY-MM-DD hh:mm
+- **date:**  ​date of the answer.   YYYY-MM-DD hh:mm:ss
 - **campaign_id:** the current campaign Identifier that is set for the correspondent campaign of the event of Mo notification. 
 - **msisdn:**  ​the original recipient number. 
 - **customer_id:**  the unique message identifier provided by the customer when sending the message.
@@ -58,5 +58,5 @@ Events can be:
 
 ### Example:
 
-[https://customerdomain.com?&date=YYY-MM-DDhh:mm&campaign_id=xxxx&msisdn=3333333333&first_name=XXX&last_name=XXX&landing_id=XXXX&notification_type=action](https://customerdomain.com?&date=YYY-MM-DDhh:mm&campaign_id=xxxx&msisdn=3333333333&first_name=XXX&last_name=XXX&landing_id=XXXX&notification_type=action)
+[https://customerdomain.com?&date=YYY-MM-DDhh:mm:ss&campaign_id=xxxx&msisdn=3333333333&first_name=XXX&last_name=XXX&landing_id=XXXX&notification_type=action](https://customerdomain.com?&date=YYY-MM-DDhh:mm:ss&campaign_id=xxxx&msisdn=3333333333&first_name=XXX&last_name=XXX&landing_id=XXXX&notification_type=action)
 
