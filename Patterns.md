@@ -1,4 +1,4 @@
-# Tabelas
+##  Tabelas
 
 Colunas no singular separados por **snake_case**
 Seguir padrão `created_at` e `updated_at` em todas as tabelas.
@@ -15,22 +15,22 @@ Colunas de relações usar o nome da tabela separadara underline e o nome do cam
 	   _	= separador
 	**id**		= nome da coluna
 	
-# Views
+## Views
 Sempre no singular
 Nomes de pastas e arquivos sempre separados por **snake_case** dentro da pasta **'Views'**
 Sub pastas somente se tasks forem herdadas. exemplo: account/user 
 
-# Controllers
+## Controllers
 Sempre no singular
 Nomes **camelCase**, nome da task com sulfixo Controller exemplo: `AccountController`
 Arquivos devem estar na pasta Controllers do projeto ou do pacote  
 
-# Models
+## Models
 Sempre nome no singular
 Nomes **camelCase**
 Models sempre acessam dados do BD, usar o nome da tabela. Exemplo: **bisc8_account** terá o model `Account`
 
-# Repository
+## Repository
 Sempre nome no singular
 Nomes **camelCase**
 Regras de negocio e metodos basicos
