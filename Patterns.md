@@ -3,16 +3,16 @@
 Colunas no singular separados por **snake_case**
 Seguir padrão `created_at` e `updated_at` em todas as tabelas.
 Sempre usar como prefixo o nome do pacote ou projeto ex: **bisc8_account**
->__bisc8__	= nome do pacote
- _		= separador
-__account__ = nome da tabela
+> **bisc8** = nome do pacote \
+    **_** = separador \
+  **account** = nome da tabela 
 
 Sempre utilizar migrations para criação e edição de tabelas
 Tentar evitar chaves estrangeiras por questão de performance, usar indice para buscar , tratar questões de relacionamento na aplicação.
 
 Colunas de relações usar o nome da tabela separadara underline e o nome do campo ex: **account_id**
->	**account**	= nome recurso
-	   _	= separador
+>	**account**	= nome recurso \
+	   **_**	= separador \
 	**id**		= nome da coluna
 	
 ## Views
